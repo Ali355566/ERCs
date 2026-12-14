@@ -11,3 +11,9 @@ vendor
 
 # Secrets
 .vercel
+.env.local
+context-output/
+
+# Python cache
+__pycache__/
+*.py[cod]
